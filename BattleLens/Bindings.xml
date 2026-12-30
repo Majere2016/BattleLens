@@ -1,0 +1,9 @@
+<Bindings>
+  <Binding name="BATTLELENS_TOGGLE" header="BATTLELENS" category="ADDONS">BattleLensCommand("toggle")</Binding>
+  <Binding name="BATTLELENS_SCENE" header="BATTLELENS" category="ADDONS">BattleLensCommand("scene")</Binding>
+  <Binding name="BATTLELENS_RESCUE" header="BATTLELENS" category="ADDONS">BattleLensCommand("rescue")</Binding>
+  <Binding name="BATTLELENS_PAGE" header="BATTLELENS" category="ADDONS">BattleLensCommand("page")</Binding>
+  <Binding name="BATTLELENS_ROLE" header="BATTLELENS" category="ADDONS">BattleLensCommand("role")</Binding>
+  <Binding name="BATTLELENS_COMPACT" header="BATTLELENS" category="ADDONS">BattleLensCommand("compact")</Binding>
+  <Binding name="BATTLELENS_DEVICE" header="BATTLELENS" category="ADDONS">BattleLensCommand("device")</Binding>
+</Bindings>

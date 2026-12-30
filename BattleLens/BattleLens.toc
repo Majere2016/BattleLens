@@ -1,0 +1,14 @@
+## Interface: 16001
+## Title: BattleLens | 手法透镜
+## Notes: Situational combat guide for WoW Forever (zhCN). /blens
+## Notes-zhCN: 结合装备、天赋与种族的输出、治疗和坦克手法卡，支持键鼠和手柄。/blens
+## Version: 0.1.0-beta.1
+## SavedVariablesPerCharacter: BattleLensDB
+Character.lua
+Keys.lua
+Damage.lua
+Roles.lua
+Guide.lua
+Live.lua
+View.lua
+Main.lua
